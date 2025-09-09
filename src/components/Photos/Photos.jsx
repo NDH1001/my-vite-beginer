@@ -11,6 +11,7 @@ const Photos = () => {
     cloneImages = cloneImages.concat(images);
     setPhotos(cloneImages);
     setNextpage(nextPage + 1);
+    console.log("load image");
   };
   useEffect(() => {
     document.title = "photos";
